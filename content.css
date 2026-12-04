@@ -5,14 +5,17 @@ a[data-ccu-unread] {
 a[data-ccu-unread]::after {
   content: "";
   position: absolute;
-  right: 6px;
+  /* gleiche Stelle wie Claudes eigener Status-Punkt (Mitte des Steuerfelds rechts) */
+  right: calc(
+    var(--df-row-ctl-inset, calc((var(--df-row-h, 32px) - var(--df-row-ctl, 24px)) / 2))
+    + var(--df-row-ctl, 24px) / 2 - 3px
+  );
   top: 50%;
-  width: 8px;
-  height: 8px;
-  margin-top: -4px;
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
   border-radius: 50%;
   background: #3b82f6;
-  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.25);
   pointer-events: none;
   z-index: 5;
 }
