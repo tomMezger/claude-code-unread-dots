@@ -1,11 +1,11 @@
 {
   "manifest_version": 3,
-  "name": "Claude Code Web – Ungelesen-Punkte",
-  "version": "1.0.2",
-  "description": "Zeigt in claude.ai/code einen blauen Punkt neben Chats, die fertig wurden, während du sie nicht offen hattest.",
+  "name": "Unread dots for Claude Code (web)",
+  "version": "1.1.0",
+  "description": "Unofficial. Shows a blue dot next to claude.ai/code sessions that finished while you weren't looking.",
   "permissions": ["storage"],
   "background": { "service_worker": "background.js" },
-  "action": { "default_title": "Ungelesen-Punkte (Klick: alle als gelesen markieren)" },
+  "action": { "default_title": "Unread dots (click: mark all as read)" },
   "content_scripts": [
     {
       "matches": ["https://claude.ai/*"],
