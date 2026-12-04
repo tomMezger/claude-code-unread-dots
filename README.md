@@ -12,6 +12,9 @@ claude.ai/code zeigt bei Remote-Control-Chats keinen «ungelesen»-Punkt
 
 ## Laden
 chrome://extensions → Entwicklermodus ein → «Entpackte Erweiterung laden» → diesen Ordner wählen.
+Gilt nur für dieses Chrome-Profil auf diesem PC (Chrome-Sync nimmt entpackte Erweiterungen nicht mit).
+Anderer PC: `git clone https://github.com/tomMezger/claude-web-ungelesen.git C:\Users\tomme\github\claude-web-ungelesen`, dann laden wie oben.
+Neue Version: `git pull` im Ordner, dann in chrome://extensions beim Eintrag auf «Neu laden» (Kreispfeil).
 
 ## Fehlersuche
 Kommen keine Punkte: Seite schaut vermutlich anders aus als angenommen.
