@@ -69,7 +69,15 @@
     return a;
   }
 
+  // Laut gespeicherter Seite (04.12.2026) markiert claude.ai einen laufenden Chat so:
+  //   <span data-session-status> Läuft</span>  im Link und  .df-tab-dot-running  daneben.
+  const RUNNING_TEXT = /l(ä|ae)uft|running|working|arbeitet/i;
+
   function rowIsBusy(row, targets) {
+    if (row.querySelector(".df-tab-dot-running")) return true;
+    for (const s of row.querySelectorAll("[data-session-status]")) {
+      if (RUNNING_TEXT.test(s.textContent || "")) return true;
+    }
     if (row.matches('[aria-busy="true"]') ||
         row.querySelector('[aria-busy="true"], [role="progressbar"], .animate-spin, animateTransform')) {
       return true;
